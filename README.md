@@ -105,6 +105,7 @@ Open an **[Issue](../../issues)** here, or tell **Staffywizard420** on Discord. 
 
 ## Videos
 
+- Full guide: https://youtu.be/D4tH5tCH6CA
 - Preview: https://youtu.be/CWB6mp4reR4
 
 ## Credits
